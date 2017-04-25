@@ -12,3 +12,6 @@ Hier können wir Programmierregeln festlegen oder definieren.
 
 Die detaillierten Infos hier:
 [https://de.slideshare.net/ashokguduru/c-net-java-general-naming-and-coding-conventions](https://de.slideshare.net/ashokguduru/c-net-java-general-naming-and-coding-conventions)
+
+## Git-Branch-Management
+[http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
