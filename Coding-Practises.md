@@ -1,5 +1,3 @@
-# Coding Practises
-
 Hier können wir Programmierregeln festlegen oder definieren.
 
 ## Naming Conventions
