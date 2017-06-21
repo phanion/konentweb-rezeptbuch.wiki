@@ -13,4 +13,4 @@ Hier organisieren wir unsere Arbeitspakete:
 * Fr, 21.04.2017 → Oberfläche und erste DB-Anbindung (HTML, Servlet, JSP, JDBC)
 * Fr, 19.05.2017 → Clientseitige Programmierung weitgehend fertig
 * Fr, 16.06.2017 → Projekt vor Fertigstellung; „Endabnahme“ vor der Projektpräsentation
-* **Mo, 10.07.2017 -> PRÜFUNG**
+* **Mo, 10.07.2017 → PRÜFUNG**
